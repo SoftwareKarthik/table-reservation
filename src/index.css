@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-forest: #1A3C34;
+  --color-forest-dark: #122B25;
+  --color-cream: #FAF6F0;
+  --color-beige: #EFE7DC;
+  --color-terracotta: #C45C3E;
+  --color-charcoal: #1E1E1C;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
